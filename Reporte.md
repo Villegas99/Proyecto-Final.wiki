@@ -1,0 +1,10 @@
+Proyecto Final
+Descripción
+Se diseño un juego en el que  se controle la posición de un objeto a través de un potenciómetro. El usuario lo podra mover entre las dos líneas de un LCD con el objetivo de esquivar los obstáculos que presentan en el escenario.  
+El juego tendrá una duración 1 minuto y 30 segundos; por cada segundo que transcurra del juego, el usuario gana 1 punto. En caso de chocar con un obstáculo se restara 1 punto, por cada 15 segundos de juego, el movimiento del escenario incrementa su velocidad. El factor multiplicativo con el que la velocidad del escenario se mueve, se muestra en la siguiente tabla:
+![imagen](https://user-images.githubusercontent.com/57148339/172285718-40f48c80-5157-46d9-90a7-8ab9cd968380.png)
+El factor multiplicativo de velocidad se usa para definir los puntos al jugador. Por ejemplo, para el tiempo de juego entre 15 y 29 segundos, los puntos al jugador por cada segundo son +2 y al chocar con un obstáculo son -2; del tiempo entre los 30 y 44 segundos, los puntos por cada segundo de
+juego son +3 y al caer en un obstáculo son -3 y así sucesivamente.
+Los puntos acumulados se mostraran al final del juego.
+El potenciómetro para la manipulación del objeto en el juego, debe girar los 270o.
+Al momento de comenzar el juego se reproduce una melodía, que aumentara su velocidad basado igual con el factor multiplicativo.
