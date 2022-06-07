@@ -20,4 +20,8 @@ Arduino Uno Atmega328p
 Desarrollo
 ![imagen](https://user-images.githubusercontent.com/57148339/172295561-4d2a94df-c060-4291-84f5-d6f32caa46b0.png)
 
-La primera que hicimos fue definir nuestros variables
+La primera que hicimos fue definir nuestros variables las cuales usaremos para controlar aspectos de nuestro juego; cabe recalcar nuestras variables en cuanto al diseño y coordenadas de los personajes; donde coorUp y coorDO donde ponemos las coordenadas donde se imprimirán los obstáculos; en Pattern1 ponemos el diseño de nuestros obstáculos los cuales serán fantasmas y Pattern2 ponemos el diseño de nuestro personaje el cual sera un tipo de pac-man.
+
+Resultados.
+Podemos observar los resultados en el siguiente link:
+https://youtu.be/huG9ANS6aWQ  
