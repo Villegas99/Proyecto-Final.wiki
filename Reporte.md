@@ -22,6 +22,11 @@ Desarrollo
 
 La primera que hicimos fue definir nuestros variables las cuales usaremos para controlar aspectos de nuestro juego; cabe recalcar nuestras variables en cuanto al diseño y coordenadas de los personajes; donde coorUp y coorDO donde ponemos las coordenadas donde se imprimirán los obstáculos; en Pattern1 ponemos el diseño de nuestros obstáculos los cuales serán fantasmas y Pattern2 ponemos el diseño de nuestro personaje el cual sera un tipo de pac-man.
 
+![imagen](https://user-images.githubusercontent.com/57148339/172299163-1fc03e7c-77f3-44ea-a335-2e1d35b76919.png)
+
+Nuestro void CreateCustomCharacter es el que nos permitirá que se imprima nuestros diseños de personajes(fantasma y pac-man)
+
+ 
 Resultados.
 Podemos observar los resultados en el siguiente link:
 https://youtu.be/huG9ANS6aWQ  
