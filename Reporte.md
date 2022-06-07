@@ -8,4 +8,4 @@ El factor multiplicativo de velocidad se usa para definir los puntos al jugador.
 juego son +3 y al caer en un obstáculo son -3 y así sucesivamente.
 Los puntos acumulados se mostraran al final del juego.
 El potenciómetro para la manipulación del objeto en el juego, debe girar los 270o.
-Al momento de comenzar el juego se reproduce una melodía, que aumentara su velocidad basado igual con el factor multiplicativo.
+Al momento de comenzar el juego se reproduce una melodía, que aumentara su velocidad con el factor multiplicativo.
