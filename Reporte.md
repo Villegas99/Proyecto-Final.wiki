@@ -9,3 +9,15 @@ juego son +3 y al caer en un obstáculo son -3 y así sucesivamente.
 Los puntos acumulados se mostraran al final del juego.
 El potenciómetro para la manipulación del objeto en el juego, debe girar los 270o.
 Al momento de comenzar el juego se reproduce una melodía, que aumentara su velocidad con el factor multiplicativo.
+
+Material
+LCD 16*2
+Dos potenciómetros de 10k
+Buzzer
+Arduino Uno Atmega328p
+
+
+Desarrollo
+![imagen](https://user-images.githubusercontent.com/57148339/172295561-4d2a94df-c060-4291-84f5-d6f32caa46b0.png)
+
+La primera que hicimos fue definir nuestros variables
