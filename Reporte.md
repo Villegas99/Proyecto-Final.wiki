@@ -20,13 +20,17 @@ Arduino Uno Atmega328p
 Desarrollo
 ![imagen](https://user-images.githubusercontent.com/57148339/172295561-4d2a94df-c060-4291-84f5-d6f32caa46b0.png)
 
-La primera que hicimos fue definir nuestros variables las cuales usaremos para controlar aspectos de nuestro juego; cabe recalcar nuestras variables en cuanto al diseño y coordenadas de los personajes; donde coorUp y coorDO donde ponemos las coordenadas donde se imprimirán los obstáculos; en Pattern1 ponemos el diseño de nuestros obstáculos los cuales serán fantasmas y Pattern2 ponemos el diseño de nuestro personaje el cual sera un tipo de pac-man.
+La primera que hicimos fue definir nuestros variables las cuales usaremos para controlar aspectos de nuestro juego; cabe recalcar nuestras variables en cuanto al diseño y coordenadas de los personajes; donde coorUp y coorDO donde ponemos las coordenadas donde se imprimirán los obstáculos; en Pattern1 ponemos el diseño de nuestros obstáculos los cuales serán fantasmas y Pattern2 ponemos el diseño de nuestro personaje el cual sera un tipo de pac-man el cual llamamos moon-man.
 
 ![imagen](https://user-images.githubusercontent.com/57148339/172299163-1fc03e7c-77f3-44ea-a335-2e1d35b76919.png)
 
-Nuestro void CreateCustomCharacter es el que nos permitirá que se imprima nuestros diseños de personajes(fantasma y pac-man)
+Nuestro void CreateCustomCharacter es el que nos permitirá que se imprima nuestros diseños de personajes(fantasma y moon-man)
 
- 
+![imagen](https://user-images.githubusercontent.com/57148339/172299915-dd0e660e-fbc7-4a3a-b1d1-175c8c5983dc.png)
+
+En el LCD_Init, hacemos que nuestro LCD inicialice nuestros diseños de personajes para no tener que llamar la función  CreateCustomCharacter cada vez que queramos imprimir nuestros personajes.
+
+
 Resultados.
 Podemos observar los resultados en el siguiente link:
 https://youtu.be/huG9ANS6aWQ  
