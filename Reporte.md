@@ -30,7 +30,13 @@ Nuestro void CreateCustomCharacter es el que nos permitirá que se imprima nuest
 
 En el LCD_Init, hacemos que nuestro LCD inicialice nuestros diseños de personajes para no tener que llamar la función  CreateCustomCharacter cada vez que queramos imprimir nuestros personajes.
 
+![imagen](https://user-images.githubusercontent.com/57148339/172966968-1157b3ad-76d2-4c8c-8fcf-9585af0fbd89.png)
 
+Para esta practica usamos el Timer0; primero preguntamos si el GameStart es igual a 1; después tenemos nuestro código de para el sonido; para esto tenemos dos variables especificas: STimeCount y SBandera. Usando el código de la practica 4; prenderemos nuestro buzzer conectado en el pin B1, cuando STimeCount se igual que la frecuencia de la nota la cual se guarda en la variable "nota", y si la SBandera es 1; si ese SBandera es 2 apagaremos el buzzer. 
+
+![imagen](https://user-images.githubusercontent.com/57148339/172967550-f77cfc6c-b66b-4f3f-b3bf-6b0a4bb270a6.png)
+
+Para el movimiento utilizamos nuestras variables time_count y bandera, para la primera fase preguntamos si Seg es menor a 30 y time_count es menor 3000; esto para asegurarnos que lo haga los primero 30 segundos del juego. Para cuando la bandera esta en 0, primero 
 Resultados.
 Podemos observar los resultados en el siguiente link:
 https://youtu.be/huG9ANS6aWQ  
